@@ -9,11 +9,10 @@ import { FormControl, FormGroup, ReactiveFormsModule } from '@angular/forms';
 
 
 @Component({
-  selector: 'app-task',
-  standalone: true,
-  imports: [FontAwesomeModule, ReactiveFormsModule],
-  templateUrl: './task.component.html',
-  styleUrl: './task.component.scss'
+    selector: 'app-task',
+    imports: [FontAwesomeModule, ReactiveFormsModule],
+    templateUrl: './task.component.html',
+    styleUrl: './task.component.scss'
 })
 export class TaskComponent {
   @Input({required: true}) task!: Task;

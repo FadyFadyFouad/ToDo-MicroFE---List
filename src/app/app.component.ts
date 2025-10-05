@@ -22,25 +22,24 @@ export interface Task {
 }
 
 @Component({
-  selector: 'app-root',
-  standalone: true,
-  imports: [
-    TaskComponent,
-    ReactiveFormsModule,
-    MatFormField,
-    MatInputModule,
-    FormsModule,
-    MatAutocompleteModule,
-    FormsModule,
-    MatFormFieldModule,
-    MatInputModule,
-    MatAutocompleteModule,
-    ReactiveFormsModule,
-    AsyncPipe,
-    CommonModule,
-  ],
-  templateUrl: './app.component.html',
-  styleUrl: './app.component.scss',
+    selector: 'app-root',
+    imports: [
+        TaskComponent,
+        ReactiveFormsModule,
+        MatFormField,
+        MatInputModule,
+        FormsModule,
+        MatAutocompleteModule,
+        FormsModule,
+        MatFormFieldModule,
+        MatInputModule,
+        MatAutocompleteModule,
+        ReactiveFormsModule,
+        AsyncPipe,
+        CommonModule,
+    ],
+    templateUrl: './app.component.html',
+    styleUrl: './app.component.scss'
 })
 export class AppComponent {
  @Input() tasks: Task[] | any;
